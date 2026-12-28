@@ -771,6 +771,16 @@ data class GameSystem(
                                         "pcsx_rearmed_frameskip_type",
                                         R.string.setting_pcsx_rearmed_frameskip_type,
                                     ),
+                                    // PlayStation Multitap: needed by 3-4 player games (Bomberman, CTR...).
+                                    ExposedSetting(
+                                        "pcsx_rearmed_multitap",
+                                        R.string.setting_pcsx_rearmed_multitap,
+                                        arrayListOf(
+                                            ExposedSetting.Value("disabled", R.string.value_pcsx_rearmed_multitap_disabled),
+                                            ExposedSetting.Value("port 1", R.string.value_pcsx_rearmed_multitap_port1),
+                                            ExposedSetting.Value("port 2", R.string.value_pcsx_rearmed_multitap_port2),
+                                        ),
+                                    ),
                                 ),
                             defaultSettings =
                                 listOf(
