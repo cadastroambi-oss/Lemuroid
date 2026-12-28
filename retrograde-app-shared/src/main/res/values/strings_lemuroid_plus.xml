@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="setting_pcsx_rearmed_frameskip_type">Pular quadros (deixa o jogo mais leve)</string>
+    <string name="controller_snes_multitap">Multitap (3 a 5 jogadores)</string>
 </resources>

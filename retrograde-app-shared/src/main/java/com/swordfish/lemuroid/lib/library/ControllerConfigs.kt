@@ -39,6 +39,16 @@ object ControllerConfigs {
                 ),
         )
 
+    // Super Multitap on the second port: players 2 to 5 (Super Bomberman, etc.).
+    val SNES_MULTITAP =
+        ControllerConfig(
+            "multitap",
+            R.string.controller_snes_multitap,
+            TouchControllerID.SNES,
+            mergeDPADAndLeftStickEvents = true,
+            libretroDescriptor = "Multitap",
+        )
+
     val SNES =
         ControllerConfig(
             "default",
